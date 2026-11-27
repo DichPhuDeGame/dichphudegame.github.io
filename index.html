@@ -71,7 +71,7 @@ nav a:hover{color:var(--chu)}
 .ghi-clip{color:var(--mo);font-size:13px;text-align:center;margin-top:8px}
 
 /* Tính năng */
-.luoi{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.luoi{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
 .the{background:var(--the);border:1px solid var(--vien);border-radius:16px;padding:24px;transition:.2s}
 .the:hover{border-color:#ff8a4c88;transform:translateY(-3px)}
 .the .bieu{font-size:30px;margin-bottom:10px}
@@ -208,6 +208,13 @@ code{background:#000;padding:2px 6px;border-radius:6px;font-size:13px;word-break
 .noi p{color:var(--mo);font-size:13px;margin-bottom:12px}
 .noi .nut{width:100%;justify-content:center;padding:10px 6px;font-size:13px;margin-top:8px;white-space:nowrap}
 .noi img{width:150px;margin:0 auto;border-radius:10px}
+.noi-trai{background:none;border:0;padding:0;box-shadow:none}
+.o-noi{background:var(--the);border:1px solid var(--vien);border-radius:16px;padding:16px;box-shadow:0 20px 50px #0007}
+.o-noi+.o-noi{margin-top:14px}
+.o-noi img{width:130px}
+.noi-phai{padding:0;overflow:hidden}
+.noi-phai img{width:100%;border-radius:0;display:block;transition:.2s}
+.noi-phai a:hover img{transform:scale(1.03)}
 .noi-trai{left:calc((100vw - 1100px)/4 - 95px)}
 .noi-phai{right:calc((100vw - 1100px)/4 - 95px)}
 @media(min-width:1520px){.noi{display:block}.cong-duoi{display:none}}
@@ -242,7 +249,7 @@ footer a{color:inherit;text-decoration:underline}
         <a class="nut nut-cam" href="#tai-ve">⬇ Tải miễn phí</a>
         <a class="nut nut-vien" href="#tinh-nang">Xem tính năng</a>
       </div>
-      <div class="tin"><span><b>✓</b> Có trên App Store</span><span><b>✓</b> Có giọng đọc tiếng Việt</span><span><b>✓</b> Tự cập nhật</span></div>
+      <div class="tin"><span><b>✓</b> Có sẵn 40+ game Việt hóa</span><span><b>✓</b> Có trên App Store</span><span><b>✓</b> Có giọng đọc tiếng Việt</span><span><b>✓</b> Tự cập nhật</span></div>
     </div>
     <div>
       <div class="clip">
@@ -261,8 +268,9 @@ footer a{color:inherit;text-decoration:underline}
 <section id="tinh-nang" class="nen2">
   <div class="khung">
     <h2>Mọi thứ Bạn cần để hiểu game</h2>
-    <p class="phu">Game nào có phụ đề tiếng Anh là dịch được.</p>
+    <p class="phu">Game nào có phụ đề tiếng Anh là dịch được. Hơn 40 game đã có sẵn bản Việt hóa ngay trong ứng dụng.</p>
     <div class="luoi">
+      <div class="the"><div class="bieu">📚</div><h3>40+ game Việt hóa sẵn</h3><p>Ứng dụng có sẵn bản Việt hóa của hơn 40 game. Câu nào có trong bản Việt hóa thì hiện ngay, không tốn lượt mã dịch; câu còn lại AI dịch như thường.</p></div>
       <div class="the"><div class="bieu">🧠</div><h3>AI dịch theo ngữ cảnh</h3><p>Hiểu cả câu chuyện, xưng hô tự nhiên như người Việt nói chuyện, không dịch máy từng chữ.</p></div>
       <div class="the"><div class="bieu">🗣️</div><h3>Mỗi nhân vật một giọng</h3><p>Đọc to bản dịch bằng giọng Việt, mỗi nhân vật được phân một giọng riêng.</p></div>
       <div class="the"><div class="bieu">🎮</div><h3>Chơi PS4, PS5 vẫn dịch được</h3><p>Lấy hình từ PS4, PS5 qua máy tính hoặc điện thoại, dịch ngay khi Bạn đang chơi.</p></div>
@@ -380,7 +388,7 @@ footer a{color:inherit;text-decoration:underline}
     <div class="hoi">
       <details><summary>Ứng dụng có mất phí không?</summary><p><b style="color:#5ee28c">Hoàn toàn miễn phí</b>, không có gói trả phí. Nếu thấy hữu ích, Bạn có thể ủng hộ tác giả tùy tâm.</p></details>
       <details><summary>Mã Gemini và Groq là gì? Có tốn tiền không?</summary><p><b style="color:#5ee28c">Hoàn toàn không tốn tiền.</b> Đây là mã để dùng AI dịch, Bạn tự tạo miễn phí bằng tài khoản Google, không cần thẻ ngân hàng. Mã chỉ lưu trên máy của Bạn, không gửi cho ai. Ứng dụng có hướng dẫn chi tiết từng bước.</p></details>
-      <details><summary>Game nào dịch được?</summary><p>Hầu hết game có phụ đề tiếng Anh: chơi trên máy tính, PS5 hoặc qua thiết bị ghi hình (capture card).</p></details>
+      <details><summary>Game nào dịch được?</summary><p>Hầu hết game có phụ đề tiếng Anh. Riêng hơn 40 game đã có sẵn bản Việt hóa trong ứng dụng nên hiện chữ còn nhanh hơn. Dùng được khi chơi trên máy tính, PS5 hoặc qua thiết bị ghi hình (capture card).</p></details>
       <details><summary>Chơi PS5 thì dùng thế nào?</summary><p>Ứng dụng lấy hình từ PS5 qua tính năng Chơi từ xa trên máy tính hoặc điện thoại, rồi hiện bản dịch trên màn hình đó hoặc đè lên TV.</p></details>
       <details><summary>Mac báo “không thể mở” hoặc “chuyển vào thùng rác”?</summary><p>Vào Cài đặt hệ thống → Quyền riêng tư &amp; Bảo mật → bấm “Vẫn mở”. Nếu vẫn không được, mở Terminal và dán lệnh: <span class="lenh"><code>xattr -cr /Applications/DichPhuDeGame.app</code><button class="chep" type="button">📋 Sao chép</button></span></p></details>
       <details><summary>Làm sao để cập nhật bản mới?</summary><p>Ứng dụng tự báo khi có bản mới, Bạn chỉ cần bấm vào thông báo để tải.</p></details>
@@ -407,15 +415,20 @@ footer a{color:inherit;text-decoration:underline}
 </section>
 
 <aside class="noi noi-trai">
+ <div class="o-noi">
   <h4>👥 Cộng đồng</h4>
   <p>Hỏi đáp, góp ý và nhận tin cập nhật sớm nhất.</p>
   <a class="nut nut-cam" href="https://www.facebook.com/groups/1617718573193579" target="_blank" rel="noopener">Nhóm Facebook</a>
   <a class="nut nut-zalo" href="https://zalo.me/0888868086" target="_blank" rel="noopener">Zalo: 08888 68086</a>
+ </div>
+ <div class="o-noi">
+  <h4>☕ Ủng hộ tác giả</h4>
+  <p>Mỗi ly cà phê giúp tác giả làm thêm tính năng mới.</p>
+  <img src="anh/ung-ho.jpg" alt="Mã QR ủng hộ">
+ </div>
 </aside>
 <aside class="noi noi-phai">
-  <h4>☕ Ủng hộ tác giả</h4>
-  <p>Ứng dụng miễn phí. Mỗi ly cà phê giúp tác giả làm thêm tính năng mới.</p>
-  <img src="anh/ung-ho.jpg" alt="Mã QR ủng hộ">
+  <a href="https://playgova.com/web/register?ref=FF4MA4EX" target="_blank" rel="noopener sponsored"><img src="anh/playgova.jpg" alt="Trải nghiệm miễn phí Cloud PC"></a>
 </aside>
 
 <footer>
